@@ -1,0 +1,70 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="windGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#ffffff;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="#87CEEB" />
+
+  <rect x="220" y="0" width="160" height="400" fill="url(#windGrad)" />
+
+  <g fill="#ffffff" opacity="0.8">
+    <rect x="230" y="450" width="2" height="120" rx="1">
+      <animate attributeName="y" values="450; -200" dur="0.3s" repeatCount="indefinite" begin="0s" />
+    </rect>
+    <rect x="370" y="450" width="4" height="150" rx="2">
+      <animate attributeName="y" values="450; -200" dur="0.4s" repeatCount="indefinite" begin="0.1s" />
+    </rect>
+    <rect x="280" y="450" width="3" height="90" rx="1.5">
+      <animate attributeName="y" values="450; -200" dur="0.25s" repeatCount="indefinite" begin="0.2s" />
+    </rect>
+    <rect x="330" y="450" width="2" height="110" rx="1">
+      <animate attributeName="y" values="450; -200" dur="0.35s" repeatCount="indefinite" begin="0.05s" />
+    </rect>
+    <rect x="200" y="450" width="1" height="80" rx="0.5">
+      <animate attributeName="y" values="450; -200" dur="0.45s" repeatCount="indefinite" begin="0.15s" />
+    </rect>
+    <rect x="400" y="450" width="2" height="140" rx="1">
+      <animate attributeName="y" values="450; -200" dur="0.3s" repeatCount="indefinite" begin="0.25s" />
+    </rect>
+    <rect x="260" y="450" width="3" height="100" rx="1.5">
+      <animate attributeName="y" values="450; -200" dur="0.38s" repeatCount="indefinite" begin="0.08s" />
+    </rect>
+    <rect x="350" y="450" width="1" height="130" rx="0.5">
+      <animate attributeName="y" values="450; -200" dur="0.28s" repeatCount="indefinite" begin="0.18s" />
+    </rect>
+    <rect x="295" y="450" width="2" height="160" rx="1" opacity="0.5">
+      <animate attributeName="y" values="450; -200" dur="0.2s" repeatCount="indefinite" begin="0s" />
+    </rect>
+    <rect x="315" y="450" width="2" height="160" rx="1" opacity="0.5">
+      <animate attributeName="y" values="450; -200" dur="0.22s" repeatCount="indefinite" begin="0.1s" />
+    </rect>
+  </g>
+
+  <g>
+    <animateTransform 
+      attributeName="transform" 
+      type="translate" 
+      values="0 0; 0 3; -2 -1; 2 2; 0 -2; 1 0; 0 0" 
+      dur="0.08s" 
+      repeatCount="indefinite" />
+
+    <path d="M 300 180 Q 290 130 315 110" fill="none" stroke="#5D4037" stroke-width="8" stroke-linecap="round" />
+    
+    <path d="M 315 110 Q 355 90 370 125 Q 330 145 315 110 Z" fill="#2ecc71" stroke="#27ae60" stroke-width="2" />
+    
+    <path d="M 300 175 
+             C 360 140, 430 220, 380 300 
+             C 350 345, 310 330, 300 320 
+             C 290 330, 250 345, 220 300 
+             C 170 220, 240 140, 300 175 Z" 
+          fill="#e74c3c" />
+          
+    <path d="M 235 230 C 220 270, 250 315, 280 315 C 255 290, 245 255, 235 230 Z" fill="#ff7675" opacity="0.7" />
+    
+    <path d="M 360 210 C 380 230, 375 260, 365 280 C 360 250, 345 220, 360 210 Z" fill="#ffffff" opacity="0.5" />
+  </g>
+</svg>
